@@ -5,7 +5,7 @@ A smart CLI tool to remember, explain, and execute commands across systems — o
 ## Installation
 
 ```bash
-go install github.com/ashish/go-cli-meta/cmd/meta@latest
+go install github.com/agaonker/ag-cli/cmd/ag@latest
 ```
 
 ## Features

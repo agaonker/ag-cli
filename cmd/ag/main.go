@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/ashish/go-cli-meta/internal/commands"
+	"github.com/agaonker/ag-cli/internal/commands"
 )
 
 func main() {
